@@ -1,0 +1,33 @@
+meta {
+  name: Document
+  type: http
+  seq: 10
+}
+
+put {
+  url: {{es-url}}/sample/_doc/111
+  body: json
+  auth: basic
+}
+
+auth:basic {
+  username: elastic
+  password: DkIedPPSCb
+}
+
+body:json {
+  {
+      "id": 111,
+      "name": "Samsung Galaxy S24 Ultra",
+      "description": "Advanced smartphone with powerful processor, stunning camera, and long-lasting battery.",
+      "price": 899.99,
+      "category": {
+          "id": 9,
+          "name": "Smartphones",
+          "parentId": 2
+      },
+      "a": {
+          "b": 1
+      }
+  }
+}

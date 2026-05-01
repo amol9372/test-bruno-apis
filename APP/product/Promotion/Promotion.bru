@@ -1,0 +1,22 @@
+meta {
+  name: Promotion
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{base-product-url}}/admin/promotion
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+      "name": "Sample Promotion",
+      "description": "{{$randomLoremLines}}",
+      "applied_to": 8,
+      "applied_to_type": "category",
+      "expires": 7, // days
+      "discount": 10 // percentage
+  }
+}

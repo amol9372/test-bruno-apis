@@ -1,0 +1,16 @@
+meta {
+  name: Mapping
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{es-url}}/productv1/_mapping
+  body: json
+  auth: basic
+}
+
+auth:basic {
+  username: elastic
+  password: DkIedPPSCb
+}

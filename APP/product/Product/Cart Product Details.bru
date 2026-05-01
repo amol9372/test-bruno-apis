@@ -1,0 +1,15 @@
+meta {
+  name: Cart Product Details
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{base-product-url}}/product?ids=83,50
+  body: none
+  auth: none
+}
+
+params:query {
+  ids: 83,50
+}

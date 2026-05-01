@@ -1,0 +1,15 @@
+meta {
+  name: Get User By Email
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{base-gateway-url}}/user
+  body: json
+  auth: none
+}
+
+headers {
+  x-auth0-user-email: amolsingh@tesla.com
+}

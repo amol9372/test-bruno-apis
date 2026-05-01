@@ -1,0 +1,63 @@
+meta {
+  name: Create Index 2
+  type: http
+  seq: 13
+}
+
+put {
+  url: {{es-url}}/sample
+  body: json
+  auth: basic
+}
+
+auth:basic {
+  username: elastic
+  password: DkIedPPSCb
+}
+
+body:json {
+  {
+      // "settings": {
+      //     "analysis": {
+      //         // "filter": {
+      //         //     "autocomplete_filter": {
+      //         //         "type": "edge_ngram",
+      //         //         "min_gram": 1,
+      //         //         "max_gram": 20
+      //         //     }
+      //         // },
+      //         "analyzer": {
+      //             "autocomplete": {
+      //                 "type": "custom",
+      //                 "tokenizer": "standard",
+      //                 "filter": [
+      //                     "lowercase",
+      //                     "autocomplete_filter"
+      //                 ]
+      //             }
+      //         }
+      //     }
+      // },
+      "mappings": {
+          "properties": {
+              "category": {
+                  "dynamic": "true",
+                  "type": "object"
+              },
+              "name": {
+                  "type": "text"
+                  // "analyzer": "autocomplete",
+                  // "search_analyzer": "standard"
+              },
+              "abc": {
+                  "type": "object",
+                  "fields": {
+                      "keyword": {
+                          "type": "keyword"
+                      }
+                  }
+              }
+          }
+      }
+  }
+}

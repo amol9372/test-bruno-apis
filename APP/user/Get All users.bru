@@ -1,0 +1,15 @@
+meta {
+  name: Get All users
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{base-gateway-url}}/admin/user/all
+  body: json
+  auth: none
+}
+
+headers {
+  email: Jace_Pfannerstill@mailinator.com
+}

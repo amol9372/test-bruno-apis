@@ -1,0 +1,18 @@
+meta {
+  name: Add Category
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{base-product-url}}/admin/category
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+      "name": "Books",
+      "parentId": null
+  }
+}

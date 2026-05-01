@@ -1,0 +1,16 @@
+meta {
+  name: Get All
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{es-url}}
+  body: json
+  auth: basic
+}
+
+auth:basic {
+  username: elastic
+  password: DkIedPPSCb
+}

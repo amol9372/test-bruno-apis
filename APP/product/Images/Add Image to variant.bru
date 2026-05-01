@@ -1,0 +1,16 @@
+meta {
+  name: Add Image to variant
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{base-gateway-url}}/admin/image/upload
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  files: @file(/Users/amolsingh/Downloads/dalle-images/products/iphone14pro/iphone14pro-1.png)
+  variant: 55
+}

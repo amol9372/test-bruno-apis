@@ -1,0 +1,27 @@
+meta {
+  name: reindex
+  type: http
+  seq: 12
+}
+
+post {
+  url: {{es-url}}/_reindex
+  body: json
+  auth: basic
+}
+
+auth:basic {
+  username: elastic
+  password: DkIedPPSCb
+}
+
+body:json {
+  {
+      "source": {
+          "index": "productv1"
+      },
+      "dest": {
+          "index": "productv2"
+      }
+  }
+}

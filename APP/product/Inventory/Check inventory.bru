@@ -1,0 +1,15 @@
+meta {
+  name: Check inventory
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{base-gateway-url}}/inventory/check?id=55
+  body: none
+  auth: none
+}
+
+params:query {
+  id: 55
+}

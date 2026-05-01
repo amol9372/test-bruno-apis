@@ -1,0 +1,20 @@
+meta {
+  name: Register
+  type: http
+  seq: 5
+}
+
+post {
+  url: localhost:8091/auth/register
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+      "email": "test_websocket_2@gmail.com",
+      "password": "amolsingh",
+      "firstName": "amol",
+      "lastName": "singh"
+  }
+}

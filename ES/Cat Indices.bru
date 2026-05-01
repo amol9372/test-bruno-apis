@@ -1,0 +1,16 @@
+meta {
+  name: Cat Indices
+  type: http
+  seq: 9
+}
+
+get {
+  url: {{es-url}}/_cat/indices
+  body: none
+  auth: basic
+}
+
+auth:basic {
+  username: elastic
+  password: DkIedPPSCb
+}

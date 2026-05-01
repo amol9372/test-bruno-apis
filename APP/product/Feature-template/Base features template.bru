@@ -1,0 +1,83 @@
+meta {
+  name: Base features template
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{base-product-url}}/admin/feature-template
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+      "categoryId": 4, //books
+      "feature_fields": [
+          {
+              "name": "brand",
+              "placeholder": "Example: Samsung"
+          },
+          {
+              "name": "model",
+              "placeholder": "Example: Galaxy S22"
+          },
+          {
+              "name": "screen_size",
+              "placeholder": "Example: 6.2 inches"
+          },
+          {
+              "name": "storage_capacity",
+              "placeholder": "Example: 128GB"
+          },
+          {
+              "name": "RAM",
+              "placeholder": "Example: 8GB"
+          },
+          {
+              "name": "operating_system",
+              "placeholder": "Example: Android 12"
+          },
+          {
+              "name": "processor_type",
+              "placeholder": "Example: Snapdragon 888"
+          },
+          {
+              "name": "battery_capacity",
+              "placeholder": "Example: 3700mAh"
+          },
+          {
+              "name": "camera_resolution",
+              "placeholder": "Example: 108MP Rear, 10MP Front"
+          },
+          {
+              "name": "connectivity",
+              "placeholder": "Example: 5G, Wi-Fi, Bluetooth 5.2"
+          },
+          {
+              "name": "color",
+              "placeholder": "Example: Phantom Black"
+          },
+          {
+              "name": "weight",
+              "placeholder": "Example: 167g"
+          },
+          {
+              "name": "dimensions",
+              "placeholder": "Example: 146 x 70 x 7.6 mm"
+          },
+          {
+              "name": "release_year",
+              "placeholder": "Example: 2023"
+          },
+          {
+              "name": "water_resistance",
+              "placeholder": "Example: IP68"
+          },
+          {
+              "name": "warranty",
+              "placeholder": "Example: 1 Year Manufacturer Warranty"
+          }
+      ]
+  }
+}

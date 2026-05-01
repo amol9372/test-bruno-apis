@@ -1,0 +1,26 @@
+meta {
+  name: Update Mapping
+  type: http
+  seq: 11
+}
+
+put {
+  url: {{es-url}}/productv1/_mapping
+  body: json
+  auth: basic
+}
+
+auth:basic {
+  username: elastic
+  password: DkIedPPSCb
+}
+
+body:json {
+  {
+      "properties": {
+          "brand_category": {
+              "type": "keyword"
+          }
+      }
+  }
+}

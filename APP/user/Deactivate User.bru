@@ -1,0 +1,11 @@
+meta {
+  name: Deactivate User
+  type: http
+  seq: 1
+}
+
+delete {
+  url: {{base-gateway-url}}/user
+  body: none
+  auth: none
+}

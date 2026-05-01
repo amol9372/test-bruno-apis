@@ -1,0 +1,15 @@
+meta {
+  name: Delete Item
+  type: http
+  seq: 3
+}
+
+delete {
+  url: {{base-cart-url}}/cart/:id
+  body: none
+  auth: none
+}
+
+params:path {
+  id: 99
+}

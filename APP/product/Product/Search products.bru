@@ -1,0 +1,43 @@
+meta {
+  name: Search products
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{base-gateway-url}}/product/search
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+      "searchTerm": "iphone",
+      "pagination": {
+          "pageNo": 0,
+          "pageSize": 30
+      },
+      "filters": [
+          {
+              "field": "brand",
+              "values": [
+                  "samsung",
+                  "apple"
+              ]
+          },
+          {
+              "field": "category.id",
+              "values": [
+                  9
+              ]
+          }
+          
+      ],
+      "sorts": [
+          {
+              "field": "id",
+              "order": "desc"
+          }
+      ]
+  }
+}

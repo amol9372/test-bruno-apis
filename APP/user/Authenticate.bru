@@ -1,0 +1,22 @@
+meta {
+  name: Authenticate
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{base-gateway-url}}/auth/login
+  body: json
+  auth: none
+}
+
+headers {
+  ~x-token-type: 
+}
+
+body:json {
+  {
+      "email": "abc@gmail.com",
+      "password": "amolsingh"
+  }
+}

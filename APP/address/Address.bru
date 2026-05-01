@@ -1,0 +1,23 @@
+meta {
+  name: Address
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{base-user-url}}/address
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "defaultAddress": false,
+    "name": "Wife",
+    "streetAddress": "321 Birch Lane",
+    "city": "Hamilton",
+    "state": "ON",
+    "postalCode": "L8R 3M2",
+    "country": "CA"
+  }
+}

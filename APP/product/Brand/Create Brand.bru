@@ -1,0 +1,18 @@
+meta {
+  name: Create Brand
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{base-product-url}}/admin/brand
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+      "name": "starbound",
+      "category": "books"
+  }
+}

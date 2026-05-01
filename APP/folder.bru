@@ -1,0 +1,17 @@
+meta {
+  name: APP
+}
+
+script:pre-request {
+  // pm.request.addHeader({key: "x-auth0-user-email", value: pm.environment.get("email")})
+  
+  pm.request.addHeader({
+      key: 'Authorization',
+      value: 'Bearer ' + bru.getVar("token")
+  });
+  
+  pm.request.addHeader({
+      key: 'x-token-type',
+      value: bru.getVar("tokenType")
+  });
+}

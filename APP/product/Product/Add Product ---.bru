@@ -1,0 +1,64 @@
+meta {
+  name: Add Product ---
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{base-product-url}}/admin/product
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+      "name": "Echoes of Andromeda",
+      "description": "An adventurous tale set in the Andromeda Galaxy, chronicling the exploration of new worlds and the discovery of ancient alien civilizations.",
+      "category": 4,
+      "brand": {
+          "name": "starbound",
+          "category": "books"
+      },
+      "features": {
+          "author": "Marcus P. Orion",
+          "genre": "Adventure Sci-Fi",
+          "publication_year": 2024,
+          "page_count": 410,
+          "language": "English",
+          "isbn": "978-7-89-012345-6"
+      },
+      "variants": [
+          {
+              "features": {
+                  "format": "Hardcover",
+                  "dimensions": "6 x 9 inches",
+                  "weight": "1.5 pounds"
+              },
+              "price": 27.99,
+              "sku": "EA-HC-410",
+              "quantity": 400
+          },
+          {
+              "features": {
+                  "format": "Paperback",
+                  "dimensions": "6 x 9 inches",
+                  "weight": "0.95 pounds"
+              },
+              "price": 20.99,
+              "sku": "EA-PB-410",
+              "quantity": 650
+          },
+          {
+              "features": {
+                  "format": "eBook",
+                  "file_format": "EPUB, PDF, MOBI",
+                  "compatible_devices": "E-readers, Tablets, Smartphones, Computers"
+              },
+              "price": 13.99,
+              "sku": "EA-EB-410",
+              "quantity": 280
+          }
+      ]
+  }
+  
+}
